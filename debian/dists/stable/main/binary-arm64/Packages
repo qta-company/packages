@@ -15,6 +15,23 @@ Homepage: https://qta.vn/
 Description: QTA client UI.
 License: BSD-3-Clause
 
+Package: qta-ui
+Architecture: arm64
+Version: 1.0.1
+Priority: optional
+Maintainer: QTA <dev@qta.vn>
+Installed-Size: 31191
+Depends: qta
+Filename: pool/main/qta-ui_v1.0.1_linux_arm64.deb
+Size: 11651296
+MD5sum: 94695c4be1c0baec0ac811960ff38b39
+SHA1: 9ced5f76d161df002cd39a3ad4f609b0f1f707b0
+SHA256: 080a1f2eeacb61e2e257fe6466f49d4c9b91e8af8249df6be2381a7ee0d8c35c
+SHA512: 5fa827365fd1b2ed5e5da446f4044c9ab97e799deb80060934d4e0619ed0a964100f1aa448267491d010d1de2d6f2d52deedce38e7ae4c6bba15ebecdacd4921
+Homepage: https://qta.vn/
+Description: QTA client UI.
+License: BSD-3-Clause
+
 Package: qta
 Architecture: arm64
 Version: 1.0.0
@@ -27,6 +44,22 @@ MD5sum: 62bc186d9dc36d590c58f5eba71b7ae2
 SHA1: 5c8913e81a6e63a4f9cdf2560fb25e9f60950ad3
 SHA256: 2876b246d6240467924cb7fe117689b35b05ebdcaca8a6122191247a3ff4ff62
 SHA512: 3a0031b677c0b54378d3368bc5d491f2fd1300f66568535966af444dc716a08e8274b834e09609cf0ce35d6edab32f4e78eca673a6b977bc9eeea78c4045584d
+Homepage: https://qta.vn/
+Description: QTA client.
+License: BSD-3-Clause
+
+Package: qta
+Architecture: arm64
+Version: 1.0.1
+Priority: optional
+Maintainer: qta <dev@qta.vn>
+Installed-Size: 40385
+Filename: pool/main/qta_v1.0.1_linux_arm64.deb
+Size: 15299846
+MD5sum: e950dbcb385d1ac10455c5e01a5bafb5
+SHA1: 0adf7de7fef19bcfb81235d7217b2d5149507f19
+SHA256: 3a5945ce12962b288ab3690385d5bffdae44ed8f028a95d212a959d93317d85a
+SHA512: 62e4be25e8a75f9e4e4a1f04250ae7d3046eddb177a8c814bb684ca2823aeb3c49255b45be64d848babcd3f776d41a6bd7bcced513e13ca035fd244bb20e538e
 Homepage: https://qta.vn/
 Description: QTA client.
 License: BSD-3-Clause
